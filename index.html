@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RA J BIO</title>
+<style>
+* {margin:0;padding:0;box-sizing:border-box;}
+body {
+  background:#050505;
+  color:#00ff88;
+  font-family:monospace;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:100vh;
+  padding:20px;
+  overflow:hidden;
+}
+.glow {
+  position:absolute;
+  width:500px;
+  height:500px;
+  background:radial-gradient(circle,#00ff88 0%,transparent 70%);
+  filter:blur(100px);
+  opacity:0.3;
+  animation:glow 4s ease-in-out infinite;
+}
+@keyframes glow {
+ 0%,100%{transform:scale(1);}
+ 50%{transform:scale(1.2);}
+}
+.box {
+  border:2px solid #00ff88;
+  padding:25px;
+  border-radius:15px;
+  max-width:420px;
+  width:100%;
+  background:rgba(0,255,136,0.05);
+  box-shadow:0 0 40px rgba(0,255,136,0.4);
+  z-index:2;
+  animation:float 3s ease-in-out infinite;
+}
+@keyframes float {
+ 0%,100%{transform:translateY(0px);}
+ 50%{transform:translateY(-10px);}
+}
+pre {
+  white-space:pre-wrap;
+  text-align:left;
+  font-size:13px;
+  line-height:1.7;
+  animation:type 2s steps(40);
+  overflow:hidden;
+}
+@keyframes type {
+  from{width:0}
+  to{width:100%}
+}
+a.btn {
+  display:block;
+  margin:12px 0;
+  padding:14px;
+  background:linear-gradient(90deg,#00ff88,#00cc6a);
+  color:#000;
+  text-decoration:none;
+  border-radius:10px;
+  font-weight:bold;
+  text-align:center;
+  transition:0.3s;
+  animation:btnGlow 2s ease-in-out infinite;
+}
+@keyframes btnGlow {
+ 0%,100%{box-shadow:0 0 10px #00ff88;}
+ 50%{box-shadow:0 0 25px #00ff88;}
+}
+a.btn:active{transform:scale(0.95);}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="box">
+<pre>⏩ 😬 𝐓𝐠 𝐍𝐚𝐦𝐞 :- RA J 🌟 😬 𝐑𝐞𝐚𝐥 𝐍𝐚𝐦𝐞 :- *𝐈 𝐝𝐨𝐧'𝐭 𝐤𝐧𝐨𝐰* 😆 😬 𝐂𝐨𝐮𝐧𝐭𝐫𝐲 :- 𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡 🇧🇩 😬 𝐅𝐑𝐎𝐌 :- 𝐒𝐘𝐋𝐇𝐄𝐓 💀 ☠️ 𝐀𝐠𝐞 :- 17 ✅ 💀 𝐁𝐢𝐫𝐭𝐡𝐝𝐚𝐲 :- 21 September 😄 ⏩⏩ 📱 𝐓𝐰𝐢𝐭𝐞𝐫 𝐈'𝐝 :- [CLICK] ☑️(@raj150k) 📱 𝐈𝐧𝐬𝐭𝐚𝐠𝐫𝐚𝐦 𝐈'𝐝 :- [CLICK] ☑️(@raj.150k) 📱 𝐅𝐚𝐜𝐞𝐛𝐨𝐤 𝐈'𝐝 :- [CLICK] ☑️(@raj150k) 📱 𝐓𝐢𝐤𝐓𝐨𝐤 𝐈'𝐝 :- [CLICK] ☑️(@raj150k) ## 𝐓𝐇𝐀𝐍𝐊 𝐅𝐎𝐑 𝐑𝐄𝐀𝐃 𝐌𝐘 𝐁𝐈𝐎 ☺️</pre>
+
+<a class="btn" href="twitter://user?screen_name=raj150k">📱 𝐓𝐰𝐢𝐭𝐞𝐫 𝐈'𝐝 :- [CLICK]</a>
+<a class="btn" href="instagram://user?username=raj.150k">📱 𝐈𝐧𝐬𝐭𝐚𝐠𝐫𝐚𝐦 𝐈'𝐝 :- [CLICK]</a>
+<a class="btn" href="fb://profile/raj150k">📱 𝐅𝐚𝐜𝐞𝐛𝐨𝐤 𝐈'𝐝 :- [CLICK]</a>
+<a class="btn" href="snssdk1128://user/profile/raj150k">📱 𝐓𝐢𝐤𝐓𝐨𝐤 𝐈'𝐝 :- [CLICK]</a>
+
+</div>
+</body>
+</html>
